@@ -1,0 +1,290 @@
+[
+  {
+    "id": "chillgamer",
+    "images": [
+      "/chill-gamer-1.jpeg",
+      "/chill-gamer-2.webp",
+      "/chill-gamer-3.webp",
+      "/chill-gamer-4.webp",
+      "/chill-gamer-5.webp"
+    ],
+    "title": "Chill Gamer",
+    "badge": "Review Platform",
+    "description": "Chill Gamer is a user-friendly platform for gamers to explore and share reviews. Built with simplicity and functionality in mind, it offers an engaging experience with features like authentication, protected routes, and animations.",
+    "allTechnologies": [
+      "React",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Firebase",
+      "AOS"
+    ],
+    "keyTechnologies": ["React", "Express", "MongoDB", "Firebase"],
+    "admin": {
+      "email": "",
+      "password": ""
+    },
+    "keyFeatures": [
+      "User-friendly platform for gamers to explore, add, update, and delete game reviews.",
+      "Secure authentication with Firebase, ensuring protected routes for features like My Reviews and Watchlist.",
+      "Fully responsive design optimized for seamless experience on mobile, tablet, and desktop.",
+      "Interactive UI enhanced with AOS animations, and React Tooltip for better engagement.",
+      "Advanced sorting and filtering options to categorize reviews based on ratings, genres, and release year."
+    ],
+    "githubLink": "https://github.com/mu-senpai/chill-gamer-client",
+    "liveLink": "https://chill-gamer-646e9.web.app/",
+    "detailsLink": "/projects/chillgamer",
+    "challenges": [
+      "Implementing a smooth Dark/Light theme switch for a personalized user experience.",
+      "Ensuring engaging UI with animations and tooltips while maintaining performance and accessibility."
+    ],
+    "futurePlans": [
+      "Add detailed analytics for users to track their review activity, trends, and favorite genres.",
+      "Introduce a recommendation system that suggests games based on review patterns and user interests."
+    ]
+  },
+  {
+    "id": "nzuac",
+    "images": [
+      "/nzuac-1.jpeg",
+      "/nzuac-2.png",
+      "/nzuac-3.png",
+      "/nzuac-4.png",
+      "/nzuac-5.png",
+      "/nzuac-6.png",
+      "/nzuac-7.png",
+      "/nzuac-8.png"
+    ],
+    "title": "NZUAC",
+    "badge": "Education Consultancy",
+    "description": "NZUAC is a educational consultancy platform that aggregates top New Zealand universities and programs. It helps students discover 500+ courses, apply online, and track applications through role-based dashboards for Students, Counselors, Partner Agencies, and Admins.",
+    "allTechnologies": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Redux Toolkit",
+      "RTK Query",
+      "Socket.io",
+      "GSAP",
+      "Radix UI",
+      "Lottie",
+      "Recharts",
+      "React Hook Form",
+      "Zod",
+      "Nest.js",
+      "PostgreSQL",
+      "Prisma",
+      "JWT"
+    ],
+    "keyTechnologies": [
+      "Next.js",
+      "Redux Toolkit",
+      "Socket.io",
+      "Nest.js",
+      "TypeScript"
+    ],
+    "keyFeatures": [
+      "Discover and search 500+ courses across partner New Zealand universities with filters and live search.",
+      "Role-based dashboards (Student / Counselor / Partner Agency / Admin) with application management and analytics.",
+      "Secure token-based authentication and state management using Redux Toolkit and RTK Query.",
+      "Real-time chat and notifications powered by Socket.io and Sonner; charts by Recharts for analytics.",
+      "WYSIWYG content (Tiptap), file export/import (xlsx), PDF generation, and Next.js revalidation endpoints for fresh content."
+    ],
+    "githubLink": "",
+    "liveLink": "https://ui.webtalnzuac.my.id/",
+    "detailsLink": "/projects/nzuac",
+    "challenges": [
+      "Building secure, role-based dashboards while keeping the UX smooth across roles.",
+      "Keeping real-time application updates (chat/status) consistent across clients and dashboards.",
+      "Optimizing data fetching and revalidation to balance freshness and performance with RTK Query and Next.js."
+    ],
+    "futurePlans": [
+      "Add PWA support and offline capabilities for mobile users.",
+      "Enhance analytics with richer visualizations and exportable reports.",
+      "Extend real-time collaboration for live application review and document syncing."
+    ]
+  },
+  {
+    "id": "gear-guild-store",
+    "images": [
+      "/gear-1.jpeg",
+      "/gear-2.png",
+      "/gear-3.png",
+      "/gear-4.png",
+      "/gear-5.png",
+      "/gear-6.png"
+    ],
+    "title": "GearGuild Store",
+    "badge": "Tech E-commerce",
+    "description": "GearGuild is a full-stack tech e-commerce project: a Next.js based front-end consuming a Node.js/Express REST API with MongoDB (Mongoose). The backend provides paginated/searchable product listings, session-based cart persistence, featured product endpoints, and a seed script for sample data; the API is CORS-enabled and Vercel-compatible.",
+    "allTechnologies": [
+      "Next.js",
+      "Redux Toolkit",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Mongoose",
+      "Tailwind CSS",
+      "RTK Query",
+      "Vercel"
+    ],
+    "keyTechnologies": [
+      "Next.js",
+      "Redux Toolkit",
+      "TypeScript",
+      "Express",
+      "MongoDB"
+    ],
+    "githubLink": "https://github.com/mu-senpai/gear-guild-store",
+    "liveLink": "https://gear-guild-store.vercel.app/",
+    "detailsLink": "/projects/gear-guild-store",
+    "keyFeatures": [
+      "Responsive, animated UI with product grid, search, filters, sorting and pagination powered by RTK Query.",
+      "REST API with paginated/searchable products, featured items, and session-based cart management.",
+      "Persistent cart, checkout modal with wallet support (bKash/Nagad), and scalable backend-ready payment flow."
+    ],
+    "challenges": [
+      "Designing scalable search, filtering and pagination across client caches and database queries.",
+      "Handling secure authentication and protected routes across client and server.",
+      "Preparing reliable checkout and payment flows while handling edge cases."
+    ],
+    "futurePlans": [
+      "Integrate next-auth with JWT, Google/GitHub login and protected server endpoints.",
+      "Add Stripe live payments, order history, receipts and multi-currency support.",
+      "Implement PWA support, product reviews, ratings and analytics dashboards."
+    ]
+  },
+  {
+    "id": "meditrack",
+    "images": [
+      "/medi-track-1.jpeg",
+      "/medi-track-2.webp",
+      "/medi-track-3.webp",
+      "/medi-track-4.webp",
+      "/medi-track-5.webp",
+      "/medi-track-6.webp",
+      "/medi-track-7.webp",
+      "/medi-track-8.webp",
+      "/medi-track-9.webp",
+      "/medi-track-10.webp"
+    ],
+    "title": "MediTrack",
+    "badge": "Management System",
+    "description": "MediTrack is a Medical Camp Management System (MCMS) built using the MERN stack. This platform simplifies the management and coordination of medical camps, empowering organizers and participants with seamless and efficient tools.",
+    "allTechnologies": [
+      "React",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "TanStack Query",
+      "Firebase",
+      "JWT",
+      "Stripe",
+      "Motion"
+    ],
+    "keyTechnologies": ["React", "Express", "MongoDB", "JWT"],
+    "admin": {
+      "email": "muhitabdullah279@gmail.com",
+      "password": "Admin@123"
+    },
+    "keyFeatures": [
+      "Fully responsive medical camp management system with secure JWT authentication and Stripe payment integration.",
+      "Organizer & Participant Dashboards with camp management, analytics, and feedback system.",
+      "Advanced search, sorting, and layout toggle for easy camp discovery and user experience.",
+      "Optimized performance with React, Node.js, Express, MongoDB, and Tailwind CSS.",
+      "Smooth UI interactions powered by Framer Motion, and TanStack Query."
+    ],
+    "githubLink": "https://github.com/mu-senpai/meditrack-client",
+    "liveLink": "https://medi-track-ede0d.web.app/",
+    "detailsLink": "/projects/meditrack",
+    "challenges": [
+      "Implementing secure JWT authentication while ensuring smooth user experience and protected access to sensitive routes.",
+      "Managing complex search, sort, and pagination for available camps to enhance user experience and system performance.",
+      "Ensuring efficient data fetching and state management using TanStack Query while avoiding redundant API calls."
+    ],
+    "futurePlans": [
+      "Integrate WebSockets to enable real-time updates for participant registrations and camp status changes dynamically.",
+      "Enhance analytics dashboards by adding more detailed visualizations to help organizers and participants track camp data.",
+      "Develop a mobile-friendly progressive web app (PWA) to improve accessibility and allow offline interactions for users."
+    ]
+  },
+  {
+    "id": "techsphere",
+    "images": [
+      "/tech-sphere-1.jpeg",
+      "/tech-sphere-2.webp",
+      "/tech-sphere-3.webp",
+      "/tech-sphere-4.webp",
+      "/tech-sphere-5.webp"
+    ],
+    "title": "TechSphere",
+    "badge": "Blogging Platform",
+    "description": "TechSphere is an IT/Tech-related blogging website designed to deliver a seamless and engaging user experience for tech enthusiasts. Built with modern web technologies, it enables users to explore, post, and interact with blogs in a visually appealing and highly functional environment.",
+    "allTechnologies": [
+      "React",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Firebase",
+      "JWT",
+      "Motion"
+    ],
+    "keyTechnologies": ["React", "Express", "MongoDB", "JWT"],
+    "admin": {
+      "email": "",
+      "password": ""
+    },
+    "keyFeatures": [
+      "Fully responsive IT/Tech blogging platform with secure Firebase authentication and JWT-protected private routes.",
+      "Advanced blog functionality allowing users to explore, post, comment, update, and wishlist blogs.",
+      "Powerful search, filtering, and sorting options for enhanced blog discovery and user experience.",
+      "Optimized performance with React, Node.js, Express, MongoDB, and Tailwind CSS.",
+      "Smooth UI animations powered by Framer Motion."
+    ],
+    "githubLink": "https://github.com/mu-senpai/tech-sphere-client",
+    "liveLink": "https://tech-sphere-3568c.web.app/",
+    "detailsLink": "/projects/techsphere",
+    "challenges": [
+      "Ensuring a seamless authentication flow while managing Firebase authentication and JWT protection.",
+      "Optimizing data fetching and state management for efficient search, filtering, and wishlist functionality."
+    ],
+    "futurePlans": [
+      "Implement AI-powered content recommendations for personalized blog suggestions.",
+      "Expand community engagement with discussion forums, user badges, and real-time interactions."
+    ]
+  },
+  {
+    "id": "peddy",
+    "images": ["/peddy-1.jpeg", "/peddy-2.webp", "/peddy-3.webp"],
+    "title": "Peddy",
+    "badge": "Adoption Platform",
+    "description": "Peddy is a modern, responsive web application for pet adoption that allows users to browse, filter, and adopt pets dynamically. It includes features like sorting by price, viewing detailed pet information, and liking favorite pets. The platform leverages external APIs for real-time data and ensures a seamless user experience through a clean and responsive design.",
+    "allTechnologies": ["JavaScript ES6", "Tailwind CSS", "HTML5"],
+    "keyTechnologies": ["JavaScript ES6", "Tailwind CSS", "HTML5"],
+    "admin": {
+      "email": "",
+      "password": ""
+    },
+    "keyFeatures": [
+      "Fully Responsive Design ensuring a seamless experience across desktop, tablet, and mobile screens.",
+      "Dynamic Pet Listings fetching real-time data from APIs, categorized by pet types like dogs, cats, and rabbits.",
+      "Sorting by Price allowing users to organize pets in descending order for better decision-making.",
+      "Like & Adopt Pets with an interactive favorite feature and a smooth adoption confirmation process.",
+      "Detailed Pet Information including breed, birth date, gender, and vaccination status displayed in a modal."
+    ],
+    "githubLink": "https://github.com/mu-senpai/peddy",
+    "liveLink": "https://peddy-a-pet-store.netlify.app/",
+    "detailsLink": "/projects/peddy",
+    "challenges": [
+      "Handling API data efficiently while ensuring fast load times and smooth user interactions.",
+      "Optimizing error handling to provide meaningful placeholders when data is missing or unavailable."
+    ],
+    "futurePlans": [
+      "Enhance filtering options to allow users to refine searches by age, breed, and location."
+    ]
+  }
+]
